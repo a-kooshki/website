@@ -1,0 +1,23 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://akooshki.com/sitemap.xml
+
+# Crawl delay for better performance
+Crawl-delay: 2
+
+# Disallow crawling of internal directories
+Disallow: /admin/
+Disallow: /api/
+Disallow: /private/
+Disallow: /assets/
+
+# Allow all other pages
+Allow: /$
+Allow: /stones/
+Allow: /projects/
+Allow: /about
+Allow: /contact
+Allow: /quarry
+Allow: /processing
+Allow: /export

@@ -1,0 +1,68 @@
+import { ProcessStep } from '@/types';
+
+export const processSteps: ProcessStep[] = [
+  {
+    id: 'extraction',
+    title: 'Block Extraction',
+    description: 'Precision extraction of raw stone blocks from our quarries using state-of-the-art diamond wire cutting technology.',
+    image: '/images/process/extraction.jpg',
+    icon: 'mountain',
+    order: 1,
+  },
+  {
+    id: 'selection',
+    title: 'Block Selection',
+    description: 'Expert selection of the finest blocks based on color consistency, veining patterns, and structural integrity.',
+    image: '/images/process/selection.jpg',
+    icon: 'eye',
+    order: 2,
+  },
+  {
+    id: 'gang-saw',
+    title: 'Gang Saw Cutting',
+    description: 'Multi-blade gang saws cut blocks into slabs with unparalleled precision and minimal material waste.',
+    image: '/images/process/gang-saw.jpg',
+    icon: 'saw',
+    order: 3,
+  },
+  {
+    id: 'slab-production',
+    title: 'Slab Production',
+    description: 'Slabs are calibrated to exact thicknesses and polished to reveal the natural beauty of the stone.',
+    image: '/images/process/slab-production.jpg',
+    icon: 'slab',
+    order: 4,
+  },
+  {
+    id: 'surface-processing',
+    title: 'Surface Processing',
+    description: 'Advanced surface treatments including polishing, honing, brushing, and texturing to achieve desired finishes.',
+    image: '/images/process/surface-processing.jpg',
+    icon: 'polish',
+    order: 5,
+  },
+  {
+    id: 'cnc-cutting',
+    title: 'CNC Precision Cutting',
+    description: 'Computer-controlled CNC machines enable complex shapes, intricate patterns, and precise dimensions.',
+    image: '/images/process/cnc.jpg',
+    icon: 'cnc',
+    order: 6,
+  },
+  {
+    id: 'quality-control',
+    title: 'Quality Control',
+    description: 'Rigorous inspection of every piece for color consistency, structural integrity, and dimensional accuracy.',
+    image: '/images/process/quality-control.jpg',
+    icon: 'check',
+    order: 7,
+  },
+  {
+    id: 'packaging',
+    title: 'Packaging & Logistics',
+    description: 'Professional packaging and global logistics ensure safe delivery to any destination worldwide.',
+    image: '/images/process/packaging.jpg',
+    icon: 'box',
+    order: 8,
+  },
+];
